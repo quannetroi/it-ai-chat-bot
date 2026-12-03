@@ -34,7 +34,7 @@ def to_contents(messages):
 
 def stream_reply(messages):
     for chunk in client.models.generate_content_stream(
-        model="genemi-3.5-flash-lite",
+        model="gemini-3.5-flash-lite",
         contents=to_contents(messages),
         config=types.GenerateContentConfig(system_instruction=SYSTEM),
     ):
